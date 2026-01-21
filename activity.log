@@ -50,3 +50,4 @@
 - [2026-01-21 09:12:18] refactor: optimize data structure
 - [2026-01-21 11:17:16] test: add test verification case
 - [2026-01-21 11:56:03] chore: update daily log
+- [2026-01-21 21:28:22] feat: add utility helper function
