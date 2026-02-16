@@ -115,3 +115,4 @@
 - [2026-02-12 21:25:49] refactor: optimize data structure
 - [2026-02-16 09:26:02] style: format code examples
 - [2026-02-16 19:21:53] perf: optimize algorithmic complexity
+- [2026-02-16 21:02:09] docs: add summary for core concepts
