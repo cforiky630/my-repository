@@ -126,3 +126,4 @@
 - [2026-02-19 11:02:02] docs: add summary for core concepts
 - [2026-02-19 12:36:34] feat: add code snippet
 - [2026-02-19 12:55:36] fix: fix typo in documentation
+- [2026-02-19 17:06:54] perf: optimize algorithmic complexity
