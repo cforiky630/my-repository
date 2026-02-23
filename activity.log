@@ -129,3 +129,4 @@
 - [2026-02-19 17:06:54] perf: optimize algorithmic complexity
 - [2026-02-19 20:27:48] refactor: optimize data structure
 - [2026-02-20 22:28:12] fix: fix typo in documentation
+- [2026-02-23 12:41:26] feat: add utility helper function
