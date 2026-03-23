@@ -205,3 +205,4 @@
 - [2026-03-20 19:22:25] refactor: optimize data structure
 - [2026-03-20 20:29:03] feat: implement algorithm practice
 - [2026-03-23 09:12:50] style: format code examples
+- [2026-03-23 10:09:57] feat: add utility helper function
