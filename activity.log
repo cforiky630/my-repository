@@ -277,3 +277,4 @@
 - [2026-04-14 19:59:13] docs: update study record
 - [2026-04-14 22:03:15] feat: add utility helper function
 - [2026-04-15 11:41:45] style: format code examples
+- [2026-04-16 11:07:18] refactor: optimize data structure
