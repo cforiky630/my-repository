@@ -378,3 +378,4 @@
 - [2026-05-15 15:30:02] perf: optimize algorithmic complexity
 - [2026-05-15 19:09:13] docs: update notes
 - [2026-05-18 13:09:22] fix: fix typo in documentation
+- [2026-05-18 16:46:43] feat: add utility helper function
