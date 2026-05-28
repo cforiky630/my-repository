@@ -406,3 +406,4 @@
 - [2026-05-27 21:01:08] docs: add summary for core concepts
 - [2026-05-28 10:29:02] feat: implement algorithm practice
 - [2026-05-28 15:51:31] style: format code examples
+- [2026-05-28 17:45:59] feat: add utility helper function
