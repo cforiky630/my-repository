@@ -457,3 +457,4 @@
 - [2026-06-17 21:33:10] docs: update notes
 - [2026-06-17 21:39:38] docs: add summary for core concepts
 - [2026-06-17 22:39:26] perf: optimize algorithmic complexity
+- [2026-06-18 10:55:12] style: format code examples
