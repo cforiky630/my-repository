@@ -501,3 +501,4 @@
 - [2026-07-01 10:39:15] chore: update daily log
 - [2026-07-01 11:49:12] perf: optimize algorithmic complexity
 - [2026-07-01 12:12:04] fix: fix typo in documentation
+- [2026-07-01 14:52:30] feat: add utility helper function
