@@ -590,3 +590,4 @@
 - [2026-08-06 15:00:02] docs: update study record
 - [2026-08-06 16:13:57] docs: update study record
 - [2026-08-06 16:32:36] refactor: optimize data structure
+- [2026-08-06 18:01:25] feat: add utility helper function
