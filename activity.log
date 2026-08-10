@@ -601,3 +601,4 @@
 - [2026-08-07 22:26:09] docs: update notes
 - [2026-08-07 22:32:21] test: add test verification case
 - [2026-08-10 09:34:17] docs: update study record
+- [2026-08-10 09:35:39] refactor: optimize data structure
