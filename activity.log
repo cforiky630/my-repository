@@ -668,3 +668,4 @@
 - [2026-09-02 13:12:56] style: format code examples
 - [2026-09-02 16:20:12] fix: fix typo in documentation
 - [2026-09-02 16:28:12] feat: add code snippet
+- [2026-09-02 16:42:27] feat: add utility helper function
