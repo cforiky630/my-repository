@@ -1,9 +1,0 @@
-.env
-.env.*
-!.env.example
-.local-data/
-.venv/
-.venv-infra-check/
-__pycache__/
-*.pyc
-*.dump
